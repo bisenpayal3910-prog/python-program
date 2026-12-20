@@ -29,3 +29,28 @@ OneName ="naam"
 # 2. float (floating-point number)
 # 3. str (string)
 # 4. bool (boolean)
+
+a1 = -23
+b1 =23.4
+c1 =14/3
+v1 = 23j
+
+
+print(type(c1))
+print(type(a1))
+print(type(v1))
+
+
+s = 'pallu'
+print(type(s))
+ 
+ 
+t = True
+print(type(t))
+
+
+t = "True"
+print(type(t))
+
+
+
