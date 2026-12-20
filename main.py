@@ -84,3 +84,28 @@ print(a4)
 a5 = "12"
 a5 = int(a5)
 print(a5)
+
+
+a6 = 23
+print(bool(a6))
+
+a7= 0.0
+print(bool(a7))
+
+a8 = 0
+print(bool(a8))
+
+
+a9 =  " "
+print(bool(a9))
+
+# types of type conversion in python
+# 1. Implicit Type Conversion (Type Casting)
+# 2. Explicit Type Conversion (Type Casting)
+
+
+# implicit type converstion is done by python automatically when we perform operations on different data types. For example, if we add an integer and a float, python will automatically convert the integer to a float before performing the operation.
+
+# Explicit type conversion is done by the programmer using built-in functions like int(), float(), str(), etc. For example, if we want to convert a string to an integer, we can use the int() function.
+
+
