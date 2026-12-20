@@ -53,4 +53,34 @@ t = "True"
 print(type(t))
 
 
+# String
 
+a2 = "A"
+print(ord(a2))
+
+b2 = "z"
+print(ord(b2))
+
+
+# slice method in python
+
+a3= "hello Student"
+
+print(a3[0:5])
+
+
+
+
+# Type Conversion
+# ek data type ko dusre data tpy me convert krna
+
+
+
+a4 = 12
+a4 = str(a4)
+print(a4)
+
+
+a5 = "12"
+a5 = int(a5)
+print(a5)
